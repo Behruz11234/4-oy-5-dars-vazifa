@@ -1,0 +1,12 @@
+ [
+ {
+    "id":1,
+    "name":"Kuchukcha" ,
+    "price":100000
+  }, 
+  {
+    "id":2,
+    "name":"Pishak" ,
+    "price": 120000
+  }
+]

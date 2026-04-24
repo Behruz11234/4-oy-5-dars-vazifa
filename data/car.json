@@ -1,0 +1,12 @@
+[
+      {
+    "id":1,
+    "name":"Malibu Turbo",
+    "price": 192000000
+  } , 
+    {
+    "id":2,
+    "name":"Jentra",
+    "price":125000000
+  }
+]
